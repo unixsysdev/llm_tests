@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 2 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking, "What is 2 + 2?" Maybe they're practicing math or just asking some basic math questions now. First, I should address the obvious question. 2 added to itself is a typical operation
+--------------------------------------------------------------------------------

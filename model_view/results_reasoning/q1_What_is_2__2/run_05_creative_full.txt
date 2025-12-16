@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 5 (creative)
+================================================================================
+
+Parameters: temp=1.2, top_p=0.95, top_k=50
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so the question is, what is 2 plus 2? Hmm, I know that addition is combining numbers. So, 2 plus 2 means adding the two numbers together. Let me think... If I have one number
+--------------------------------------------------------------------------------

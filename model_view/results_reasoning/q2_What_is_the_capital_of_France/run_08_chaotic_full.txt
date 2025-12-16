@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 8 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so I’ve heard that France's capital is Paris because I know it is the main city and the headquarters of the nation. But wait, maybe I should confirm that. I remember reading information about capitals, sometimes it's important to
+--------------------------------------------------------------------------------

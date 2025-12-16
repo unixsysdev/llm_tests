@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 7 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the question is asking "What is 10 minus 3?" So, that formula in another way, right? Like base-10, maybe? Because sometimes people might confuse subtraction with algebra or some other operation in large
+--------------------------------------------------------------------------------

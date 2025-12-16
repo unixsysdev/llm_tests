@@ -1,0 +1,28 @@
+================================================================================
+LAYER-BY-LAYER GENERATION ANALYSIS SUMMARY
+================================================================================
+
+Model: Qwen/Qwen3-0.6B
+Number of layers: 28
+Mode: Non-thinking (direct answer)
+
+
+Question 1: What is 2 + 2?
+  Response: 2 + 2 = 4.
+  Tokens generated: 9
+  First layer with >50% token match: Layer 27
+
+Question 2: What is the capital of France?
+  Response: The capital of France is **Paris**.
+  Tokens generated: 10
+  First layer with >50% token match: Layer 27
+
+Question 3: What color is the sky?
+  Response: The sky is usually described as **blue**, but its color can vary depending on the time of day, locat...
+  Tokens generated: 50
+  First layer with >50% token match: Layer 27
+
+Question 4: What is 10 - 3?
+  Response: 10 - 3 equals **7**.
+  Tokens generated: 11
+  First layer with >50% token match: Layer 27

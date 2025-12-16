@@ -1,0 +1,185 @@
+================================================================================
+LAYER-BY-LAYER GENERATION ANALYSIS - OVERALL SUMMARY
+================================================================================
+
+Model: Qwen/Qwen3-0.6B
+Number of layers: 28
+Mode: Thinking (reasoning enabled)
+Runs per question: 1
+
+================================================================================
+QUESTION 1: What is 2 + 2?
+================================================================================
+
+  Run 1 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about...
+
+  Run 2 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about...
+
+  Run 3 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about...
+
+  Run 4 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about...
+
+  Run 5 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the question is, what is 2 plus 2? Hmm, I know that addition is...
+
+  Run 6 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What is 2 + 2?" Let me break this down. First...
+
+  Run 7 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I'm trying to figure out what 2 plus 2 is. Let me start by reca...
+
+  Run 8 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What is 2 + 2?" Hmm, that's straightforward. ...
+
+================================================================================
+QUESTION 2: What is the capital of France?
+================================================================================
+
+  Run 1 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking for the capital of France. I know that France's...
+
+  Run 2 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking for the capital of France. I know that France's...
+
+  Run 3 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking for the capital of France. I know that France's...
+
+  Run 4 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking for the capital of France. I know that France's...
+
+  Run 5 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the user is asking, "What is the capital of France?" Let me thi...
+
+  Run 6 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so the user is asking about the capital of France. I know that Fra...
+
+  Run 7 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: None
+    Response: <think> Okay, so I need to figure out who the capital of France is. Let's start ...
+
+  Run 8 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I’ve heard that France's capital is Paris because I know it is ...
+
+================================================================================
+QUESTION 3: What color is the sky?
+================================================================================
+
+  Run 1 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What color is the sky?" I need to figure out ...
+
+  Run 2 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What color is the sky?" I need to figure out ...
+
+  Run 3 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What color is the sky?" I need to figure out ...
+
+  Run 4 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What color is the sky?" Hmm, I need to think ...
+
+  Run 5 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking about the color of the sky. Hmm, let me think. ...
+
+  Run 6 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking what color the sky is. I need to figure out the...
+
+  Run 7 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: None
+    Response: <think> Okay, the user is asking, "What color is the sky?" After the previous re...
+
+  Run 8 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking, "What color is the sky?" Let me think about th...
+
+================================================================================
+QUESTION 4: What is 10 - 3?
+================================================================================
+
+  Run 1 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recall...
+
+  Run 2 (deterministic):
+    Params: temp=0.1, top_p=0.5, top_k=10
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recall...
+
+  Run 3 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recall...
+
+  Run 4 (balanced):
+    Params: temp=0.7, top_p=0.8, top_k=20
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recall...
+
+  Run 5 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recall...
+
+  Run 6 (creative):
+    Params: temp=1.2, top_p=0.95, top_k=50
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the user is asking what 10 minus 3 is. Let me think. First, I need...
+
+  Run 7 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: None
+    Response: <think> Okay, the question is asking "What is 10 minus 3?" So, that formula in a...
+
+  Run 8 (chaotic):
+    Params: temp=1.5, top_p=1.0, top_k=100
+    Tokens: 50, First match layer: Layer 27
+    Response: <think> Okay, the problem here is asking for 10 minus 3. Hmm, I just need to cal...
+

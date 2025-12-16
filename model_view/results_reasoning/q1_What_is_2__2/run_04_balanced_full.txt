@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 4 (balanced)
+================================================================================
+
+Parameters: temp=0.7, top_p=0.8, top_k=20
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. First, I need to figure out what the user is really asking. They just wrote "2 + 2,"
+--------------------------------------------------------------------------------

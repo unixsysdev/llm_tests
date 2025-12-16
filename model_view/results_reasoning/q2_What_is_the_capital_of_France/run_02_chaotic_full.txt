@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 2 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so I know France is in Europe and the capital, I think it's London. Am I right? Wait, hold on, no, London has done so many things. Maybe Australia there but Paris. No, the US was
+--------------------------------------------------------------------------------

@@ -1,0 +1,33 @@
+================================================================================
+COMPARISON: What color is the sky?
+================================================================================
+
+Total runs: 8
+
+RUN SUMMARY:
+--------------------------------------------------------------------------------
+Run    Preset          Temp   TopP   TopK   Tokens   Match Layer 
+--------------------------------------------------------------------------------
+1      deterministic   0.10   0.50   10     50       27          
+2      deterministic   0.10   0.50   10     50       27          
+3      balanced        0.70   0.80   20     50       27          
+4      balanced        0.70   0.80   20     50       27          
+5      creative        1.20   0.95   50     50       27          
+6      creative        1.20   0.95   50     50       27          
+7      chaotic         1.50   1.00   100    50       None        
+8      chaotic         1.50   1.00   100    50       27          
+
+RESPONSE PREVIEWS:
+--------------------------------------------------------------------------------
+Run 01 (deterministic): <think> Okay, the user is asking, "What color is the sky?" I need to figure out the answer. First, I...
+Run 02 (deterministic): <think> Okay, the user is asking, "What color is the sky?" I need to figure out the answer. First, I...
+Run 03 (balanced): <think> Okay, the user is asking, "What color is the sky?" I need to figure out the answer. First, I...
+Run 04 (balanced): <think> Okay, the user is asking, "What color is the sky?" Hmm, I need to think about how to answer ...
+Run 05 (creative): <think> Okay, the user is asking about the color of the sky. Hmm, let me think. I know the sky is bl...
+Run 06 (creative): <think> Okay, the user is asking what color the sky is. I need to figure out the answer based on com...
+Run 07 (chaotic): <think> Okay, the user is asking, "What color is the sky?" After the previous response I provided to...
+Run 08 (chaotic): <think> Okay, the user is asking, "What color is the sky?" Let me think about this.  First, I need t...
+
+LAYER CONVERGENCE ANALYSIS:
+--------------------------------------------------------------------------------
+Layer 00: All runs agree on first token: 'mø'

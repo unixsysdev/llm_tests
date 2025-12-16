@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 5 (creative)
+================================================================================
+
+Parameters: temp=1.2, top_p=0.95, top_k=50
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so the user is asking, "What is the capital of France?" Let me think. I know France's capital is Paris. But wait, maybe I should double-check to make sure. I remember reading that Paris is indeed the
+--------------------------------------------------------------------------------

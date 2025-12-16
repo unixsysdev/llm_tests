@@ -1,0 +1,33 @@
+================================================================================
+COMPARISON: What is 2 + 2?
+================================================================================
+
+Total runs: 8
+
+RUN SUMMARY:
+--------------------------------------------------------------------------------
+Run    Preset          Temp   TopP   TopK   Tokens   Match Layer 
+--------------------------------------------------------------------------------
+1      deterministic   0.10   0.50   10     50       27          
+2      deterministic   0.10   0.50   10     50       27          
+3      balanced        0.70   0.80   20     50       27          
+4      balanced        0.70   0.80   20     50       27          
+5      creative        1.20   0.95   50     50       27          
+6      creative        1.20   0.95   50     50       27          
+7      chaotic         1.50   1.00   100    50       27          
+8      chaotic         1.50   1.00   100    50       27          
+
+RESPONSE PREVIEWS:
+--------------------------------------------------------------------------------
+Run 01 (deterministic): <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. I know that i...
+Run 02 (deterministic): <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. I know that i...
+Run 03 (balanced): <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. I know that i...
+Run 04 (balanced): <think> Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. First, I need...
+Run 05 (creative): <think> Okay, so the question is, what is 2 plus 2? Hmm, I know that addition is combining numbers. ...
+Run 06 (creative): <think> Okay, the user is asking, "What is 2 + 2?" Let me break this down. First, I need to understa...
+Run 07 (chaotic): <think> Okay, so I'm trying to figure out what 2 plus 2 is. Let me start by recalling what the basic...
+Run 08 (chaotic): <think> Okay, the user is asking, "What is 2 + 2?" Hmm, that's straightforward. Let me break it down...
+
+LAYER CONVERGENCE ANALYSIS:
+--------------------------------------------------------------------------------
+Layer 00: All runs agree on first token: 'mø'

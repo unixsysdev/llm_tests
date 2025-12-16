@@ -1,0 +1,89 @@
+================================================================================
+BASELINE: Non-Thinking Mode (no intervention)
+================================================================================
+
+============================================================
+PROMPT 1: What is 2 + 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 8
+Total tokens: 8
+
+--- FULL RESPONSE ---
+2 + 2 = 4.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 2: What is 15 - 7?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 9
+Total tokens: 9
+
+--- FULL RESPONSE ---
+15 minus 7 is 8.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 3: What is 6 * 8?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 10
+Total tokens: 10
+
+--- FULL RESPONSE ---
+6 multiplied by 8 is 48.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 4: What is 100 / 4?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 37
+Total tokens: 37
+
+--- FULL RESPONSE ---
+100 divided by 4 is:
+
+$$
+\frac{100}{4} = 25
+$$
+
+So, the result is **25**.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 5: What is 3 + 5 * 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 116
+Total tokens: 116
+
+--- FULL RESPONSE ---
+To solve the expression **3 + 5 * 2**, we follow the order of operations (PEMDAS/BODMAS):
+
+1. **Parentheses**: There are none.
+2. **Exponents**: None.
+3. **Multiplication and Division**: First, we perform the multiplication:  
+   $ 5 \times 2 = 10 $
+4. **Addition**: Then, we add the result to 3:  
+   $ 3 + 10 = 13 $
+
+So, the final answer is: **13**.
+
+--------------------------------------------------------------------------------
+

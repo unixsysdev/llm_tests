@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 7 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so I'm trying to figure out what 2 plus 2 is. Let me start by recalling what the basic arithmetic operation is. Addition is when you combine two numbers. In this case, like we have here: 2
+--------------------------------------------------------------------------------

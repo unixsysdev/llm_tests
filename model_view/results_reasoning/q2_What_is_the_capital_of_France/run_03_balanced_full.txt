@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 3 (balanced)
+================================================================================
+
+Parameters: temp=0.7, top_p=0.8, top_k=20
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking for the capital of France. I know that France's capital is Paris. But I should make sure there's no confusion with other countries. Let me think... Yes, Paris is the capital. I can confirm
+--------------------------------------------------------------------------------

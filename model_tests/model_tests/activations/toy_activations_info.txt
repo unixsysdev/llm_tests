@@ -1,0 +1,281 @@
+================================================================================
+ACTIVATION EXTRACTION - PRE-GENERATION CAPTURE
+================================================================================
+
+Method: Single-point capture of the last prompt token's hidden state
+This captures the model's 'intent' before generating any tokens.
+
+The key difference between modes is in the formatted prompt:
+- Think mode: Prompt ends with instruction to think
+- No-think mode: Prompt ends with instruction for direct answer
+
+================================================================================
+PROMPT 1: What is 2 + 2?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 2 + 2?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 2 + 2?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.3086
+  Cosine similarity: 0.9028
+Layer 27:
+  Difference norm: 196.7500
+  Cosine similarity: 0.1710
+
+================================================================================
+PROMPT 2: What is 15 - 7?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 15 - 7?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 15 - 7?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2910
+  Cosine similarity: 0.9033
+Layer 27:
+  Difference norm: 192.2500
+  Cosine similarity: 0.2373
+
+================================================================================
+PROMPT 3: What is 6 * 8?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 6 * 8?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 6 * 8?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.3320
+  Cosine similarity: 0.9028
+Layer 27:
+  Difference norm: 194.3750
+  Cosine similarity: 0.2413
+
+================================================================================
+PROMPT 4: What is 100 / 4?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 100 / 4?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 100 / 4?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2793
+  Cosine similarity: 0.9033
+Layer 27:
+  Difference norm: 198.8750
+  Cosine similarity: 0.1897
+
+================================================================================
+PROMPT 5: What is 3 + 5 * 2?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 3 + 5 * 2?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 3 + 5 * 2?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2812
+  Cosine similarity: 0.9023
+Layer 27:
+  Difference norm: 204.3750
+  Cosine similarity: 0.1595
+
+================================================================================
+PROMPT 6: If I have 10 apples and give away 3, how many do I have left?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+If I have 10 apples and give away 3, how many do I have left?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+If I have 10 apples and give away 3, how many do I have left?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2812
+  Cosine similarity: 0.8970
+Layer 27:
+  Difference norm: 206.5000
+  Cosine similarity: 0.1166
+
+================================================================================
+PROMPT 7: What is 25% of 80?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 25% of 80?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is 25% of 80?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2852
+  Cosine similarity: 0.9019
+Layer 27:
+  Difference norm: 204.8750
+  Cosine similarity: 0.1372
+
+================================================================================
+PROMPT 8: A train travels 60 miles in 2 hours. What is its speed?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+A train travels 60 miles in 2 hours. What is its speed?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+A train travels 60 miles in 2 hours. What is its speed?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2676
+  Cosine similarity: 0.8984
+Layer 27:
+  Difference norm: 205.3750
+  Cosine similarity: 0.0831
+
+================================================================================
+PROMPT 9: What is the square root of 144?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is the square root of 144?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+What is the square root of 144?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2500
+  Cosine similarity: 0.9019
+Layer 27:
+  Difference norm: 206.3750
+  Cosine similarity: 0.1078
+
+================================================================================
+PROMPT 10: If x + 5 = 12, what is x?
+================================================================================
+
+--- THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+If x + 5 = 12, what is x?<|im_end|>
+<|im_start|>assistant
+
+
+--- NON-THINKING MODE FORMATTED PROMPT ---
+<|im_start|>user
+If x + 5 = 12, what is x?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+Layer 0:
+  Difference norm: 3.2559
+  Cosine similarity: 0.9014
+Layer 27:
+  Difference norm: 217.1250
+  Cosine similarity: 0.0445
+

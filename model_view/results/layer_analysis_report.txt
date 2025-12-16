@@ -1,0 +1,578 @@
+================================================================================
+LAYER-BY-LAYER TOKEN PREDICTION ANALYSIS
+================================================================================
+
+EXPERIMENT DESCRIPTION:
+----------------------------------------
+For each generated token, we capture the hidden state at every layer
+and run it through the unembedding (lm_head) to see what token each
+layer would predict.
+
+Model: Qwen/Qwen3-0.6B
+Number of layers: 28
+Mode: Non-thinking (direct answer)
+
+================================================================================
+PROMPT: What is 2 + 2?
+================================================================================
+
+--- Token 0: '2' (id=17) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '하겠다' (p=0.000)
+  L 1:   '하겠다' (p=0.000)
+  L 2:   '하겠다' (p=0.000)
+  L 3:   ' nadzie' (p=0.000)
+  L 4:   ' nadzie' (p=0.000)
+  L 5:   ' nadzie' (p=0.000)
+  L 6:   ' nadzie' (p=0.000)
+  L 7:   ' nadzie' (p=0.000)
+  L 8:   ' pomys' (p=0.000)
+  L 9:   ' państ' (p=0.000)
+  L10:   'こんに' (p=0.000)
+  L11:   ' obed' (p=0.001)
+  L12:   ' меропри' (p=0.001)
+  L13:   ' меропри' (p=0.001)
+  L14:   ' dobr' (p=0.001)
+  L15:   'を目' (p=0.002)
+  L16:   ' dobr' (p=0.003)
+  L17:   '您好' (p=0.057)
+  L18:   'こんにちは' (p=0.250)
+  L19:   'こんにちは' (p=0.392)
+  L20:   'こんにちは' (p=0.409)
+  L21:   ' misunder' (p=0.296)
+  L22:   '�' (p=0.993)
+  L23:   '�' (p=0.999)
+  L24:   '�' (p=1.000)
+  L25:   '�' (p=0.720)
+  L26:   '玩家来说' (p=0.633)
+  L27: ✓ '2' (p=0.864)
+
+--- Token 1: ' +' (id=488) ---
+
+First layer to predict correct token as top-1: Layer 23
+
+Layer-by-layer predictions:
+  L 0:   'nd' (p=0.000)
+  L 1:   ' админист' (p=0.000)
+  L 2:   ' CLLocationCoordinate' (p=0.000)
+  L 3:   'osex' (p=0.000)
+  L 4:   'osex' (p=0.000)
+  L 5:   ' disg' (p=0.000)
+  L 6:   ' dziewcz' (p=0.000)
+  L 7:   'osex' (p=0.000)
+  L 8:   ' Nicar' (p=0.000)
+  L 9:   ' dziewcz' (p=0.000)
+  L10:   ' dziewcz' (p=0.001)
+  L11:   ' dziewcz' (p=0.001)
+  L12:   'osex' (p=0.001)
+  L13:   'シリ' (p=0.001)
+  L14:   ' Rodr' (p=0.002)
+  L15:   'をご' (p=0.003)
+  L16:   'もちろ' (p=0.010)
+  L17:   'もちろ' (p=0.048)
+  L18:   '杧' (p=0.042)
+  L19:   ' الجمع' (p=0.065)
+  L20:   ' الجمع' (p=0.685)
+  L21:   ' الجمع' (p=0.590)
+  L22:   ' الجمع' (p=0.455)
+  L23: ✓ ' +' (p=0.977)
+  L24: ✓ ' +' (p=0.905)
+  L25:   ' +\n\n' (p=0.964)
+  L26:   ' قصة' (p=0.963)
+  L27: ✓ ' +' (p=0.979)
+
+--- Token 2: ' ' (id=220) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '靺' (p=0.000)
+  L 1:   'modx' (p=0.000)
+  L 2:   'modx' (p=0.000)
+  L 3:   ' navCtrl' (p=0.000)
+  L 4:   ' fierc' (p=0.000)
+  L 5:   ' testimon' (p=0.000)
+  L 6:   'に�' (p=0.000)
+  L 7:   '靺' (p=0.000)
+  L 8:   'füh' (p=0.000)
+  L 9:   ' çoc' (p=0.000)
+  L10:   'деся' (p=0.000)
+  L11:   'деся' (p=0.001)
+  L12:   'деся' (p=0.001)
+  L13:   'деся' (p=0.002)
+  L14:   'деся' (p=0.003)
+  L15:   'деся' (p=0.002)
+  L16:   'деся' (p=0.008)
+  L17:   'させて頂' (p=0.019)
+  L18:   'させて頂' (p=0.033)
+  L19:   '玩家来说' (p=0.202)
+  L20:   '玩家来说' (p=0.576)
+  L21:   '玩家来说' (p=0.498)
+  L22:   '玩家来说' (p=0.982)
+  L23:   '玩家来说' (p=0.990)
+  L24:   '玩家来说' (p=1.000)
+  L25:   '玩家来说' (p=1.000)
+  L26:   '玩家来说' (p=0.999)
+  L27: ✓ ' ' (p=1.000)
+
+--- Token 3: '2' (id=17) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '恁' (p=0.000)
+  L 1:   ' админист' (p=0.000)
+  L 2:   'modx' (p=0.000)
+  L 3:   ' wygl' (p=0.000)
+  L 4:   ' wygl' (p=0.000)
+  L 5:   ' wygl' (p=0.000)
+  L 6:   ' wygl' (p=0.000)
+  L 7:   ' będ' (p=0.000)
+  L 8:   ' będ' (p=0.000)
+  L 9:   ' bezpoś' (p=0.000)
+  L10:   ' wygl' (p=0.001)
+  L11:   'IconModule' (p=0.001)
+  L12:   '{}'.' (p=0.001)
+  L13:   ' федеральн' (p=0.002)
+  L14:   ' çoc' (p=0.002)
+  L15:   ' wygl' (p=0.006)
+  L16:   ' wygl' (p=0.025)
+  L17:   ' wygl' (p=0.187)
+  L18:   ' wygl' (p=0.249)
+  L19:   ' przecież' (p=0.219)
+  L20:   '잖아요' (p=0.151)
+  L21:   ' przecież' (p=0.233)
+  L22:   ' الثن' (p=0.661)
+  L23:   ' الثن' (p=0.970)
+  L24:   ' الثن' (p=0.978)
+  L25:   '玩家来说' (p=0.380)
+  L26:   '玩家来说' (p=0.844)
+  L27: ✓ '2' (p=1.000)
+
+
+================================================================================
+PROMPT: What is the capital of France?
+================================================================================
+
+--- Token 0: 'The' (id=785) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '하겠다' (p=0.000)
+  L 1:   '하겠다' (p=0.000)
+  L 2:   '하겠다' (p=0.000)
+  L 3:   ' nadzie' (p=0.000)
+  L 4:   ' nadzie' (p=0.000)
+  L 5:   ' nadzie' (p=0.000)
+  L 6:   ' nadzie' (p=0.000)
+  L 7:   ' nadzie' (p=0.000)
+  L 8:   ' меропри' (p=0.000)
+  L 9:   'カテゴ' (p=0.000)
+  L10:   ' państ' (p=0.001)
+  L11:   ' państ' (p=0.001)
+  L12:   ' меропри' (p=0.001)
+  L13:   ' меропри' (p=0.001)
+  L14:   '",__' (p=0.001)
+  L15:   'ギャ' (p=0.002)
+  L16:   '�' (p=0.004)
+  L17:   ' şeh' (p=0.022)
+  L18:   ' boyc' (p=0.094)
+  L19:   ' boyc' (p=0.087)
+  L20:   'ຖ' (p=0.227)
+  L21:   'France' (p=0.865)
+  L22:   'France' (p=0.975)
+  L23:   'France' (p=0.864)
+  L24:   'France' (p=0.696)
+  L25:   ' België' (p=0.565)
+  L26:   ' België' (p=0.972)
+  L27: ✓ 'The' (p=0.999)
+
+--- Token 1: ' capital' (id=6722) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '".\n\n\n\n' (p=0.000)
+  L 1:   'oret' (p=0.000)
+  L 2:   'oret' (p=0.000)
+  L 3:   'oretical' (p=0.000)
+  L 4:   'oretical' (p=0.000)
+  L 5:   'oret' (p=0.000)
+  L 6:   'oret' (p=0.000)
+  L 7:   'oret' (p=0.000)
+  L 8:   'oret' (p=0.000)
+  L 9:   'oret' (p=0.000)
+  L10:   '�' (p=0.000)
+  L11:   '' (p=0.001)
+  L12:   '' (p=0.001)
+  L13:   '' (p=0.002)
+  L14:   '' (p=0.002)
+  L15:   '' (p=0.006)
+  L16:   '' (p=0.012)
+  L17:   'oret' (p=0.457)
+  L18:   'odore' (p=0.626)
+  L19:   'odore' (p=0.890)
+  L20:   'odore' (p=0.362)
+  L21:   '蛘' (p=0.475)
+  L22:   '蛘' (p=0.519)
+  L23:   '蛘' (p=0.838)
+  L24:   ' الولا' (p=0.609)
+  L25:   '蛘' (p=0.956)
+  L26:   ' الولا' (p=0.999)
+  L27: ✓ ' capital' (p=1.000)
+
+--- Token 2: ' of' (id=315) ---
+
+First layer to predict correct token as top-1: Layer 18
+
+Layer-by-layer predictions:
+  L 0:   'liğinde' (p=0.000)
+  L 1:   'ὐ' (p=0.000)
+  L 2:   'TURE' (p=0.000)
+  L 3:   '曷' (p=0.000)
+  L 4:   '>Lorem' (p=0.000)
+  L 5:   'ὐ' (p=0.000)
+  L 6:   '隍' (p=0.000)
+  L 7:   ' غال' (p=0.000)
+  L 8:   'location' (p=0.001)
+  L 9:   ' غال' (p=0.001)
+  L10:   '<ll' (p=0.001)
+  L11:   '<ll' (p=0.002)
+  L12:   '<ll' (p=0.003)
+  L13:   '_EDEFAULT' (p=0.002)
+  L14:   '喀' (p=0.003)
+  L15:   '是什么呢' (p=0.006)
+  L16:   '绦' (p=0.018)
+  L17:   '是什么呢' (p=0.233)
+  L18: ✓ ' of' (p=0.322)
+  L19: ✓ ' of' (p=0.766)
+  L20:   ' админист' (p=0.266)
+  L21: ✓ ' of' (p=0.994)
+  L22:   'مدينة' (p=0.468)
+  L23:   'مدينة' (p=0.752)
+  L24:   'مدينة' (p=0.937)
+  L25:   ' الولا' (p=0.860)
+  L26:   ' الولا' (p=0.999)
+  L27: ✓ ' of' (p=1.000)
+
+--- Token 3: ' France' (id=9625) ---
+
+First layer to predict correct token as top-1: Layer 21
+
+Layer-by-layer predictions:
+  L 0:   ' revenue' (p=0.000)
+  L 1:   'oret' (p=0.000)
+  L 2:   'oret' (p=0.000)
+  L 3:   'oret' (p=0.000)
+  L 4:   'oret' (p=0.000)
+  L 5:   'oret' (p=0.000)
+  L 6:   'oret' (p=0.000)
+  L 7:   'oret' (p=0.000)
+  L 8:   'oret' (p=0.000)
+  L 9:   'oret' (p=0.001)
+  L10:   'oret' (p=0.001)
+  L11:   'oret' (p=0.001)
+  L12:   '' (p=0.002)
+  L13:   '' (p=0.003)
+  L14:   '' (p=0.003)
+  L15:   '' (p=0.008)
+  L16:   '' (p=0.033)
+  L17:   '' (p=0.040)
+  L18:   '' (p=0.023)
+  L19:   'جمهورية' (p=0.172)
+  L20:   'جمهورية' (p=0.665)
+  L21: ✓ ' France' (p=0.996)
+  L22: ✓ ' France' (p=0.999)
+  L23: ✓ ' France' (p=0.998)
+  L24: ✓ ' France' (p=0.996)
+  L25: ✓ ' France' (p=1.000)
+  L26: ✓ ' France' (p=0.999)
+  L27: ✓ ' France' (p=1.000)
+
+
+================================================================================
+PROMPT: What color is the sky?
+================================================================================
+
+--- Token 0: 'The' (id=785) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '하겠다' (p=0.000)
+  L 1:   '하겠다' (p=0.000)
+  L 2:   '하겠다' (p=0.000)
+  L 3:   ' bü' (p=0.000)
+  L 4:   ' объя' (p=0.000)
+  L 5:   ' mük' (p=0.000)
+  L 6:   '하겠다' (p=0.000)
+  L 7:   ' nadzie' (p=0.000)
+  L 8:   ' меропри' (p=0.000)
+  L 9:   'カテゴ' (p=0.000)
+  L10:   ' państ' (p=0.000)
+  L11:   ' państ' (p=0.001)
+  L12:   ' меропри' (p=0.001)
+  L13:   ' меропри' (p=0.001)
+  L14:   '�' (p=0.001)
+  L15:   '任何时候' (p=0.002)
+  L16:   'ほと' (p=0.003)
+  L17:   ' none' (p=0.030)
+  L18:   ' none' (p=0.099)
+  L19:   ':no' (p=0.204)
+  L20:   ':no' (p=0.169)
+  L21:   ' misunder' (p=0.515)
+  L22:   '�' (p=0.523)
+  L23:   '�' (p=0.821)
+  L24:   '�' (p=0.255)
+  L25:   ' yaşında' (p=0.606)
+  L26:   ' yaşında' (p=0.570)
+  L27: ✓ 'The' (p=0.996)
+
+--- Token 1: ' sky' (id=12884) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '".\n\n\n\n' (p=0.000)
+  L 1:   'oret' (p=0.000)
+  L 2:   'oret' (p=0.000)
+  L 3:   'oretical' (p=0.000)
+  L 4:   'oretical' (p=0.000)
+  L 5:   'oret' (p=0.000)
+  L 6:   'oret' (p=0.000)
+  L 7:   ' electrom' (p=0.000)
+  L 8:   'ギャ' (p=0.000)
+  L 9:   'oret' (p=0.000)
+  L10:   '�' (p=0.000)
+  L11:   'oret' (p=0.000)
+  L12:   'oret' (p=0.001)
+  L13:   'oret' (p=0.002)
+  L14:   'oret' (p=0.002)
+  L15:   'oret' (p=0.003)
+  L16:   'oret' (p=0.034)
+  L17:   'oret' (p=0.472)
+  L18:   'oret' (p=0.532)
+  L19:   'oret' (p=0.933)
+  L20:   '蛘' (p=0.318)
+  L21:   'いろ' (p=0.405)
+  L22:   '�' (p=0.675)
+  L23:   '�' (p=0.977)
+  L24:   '�' (p=0.992)
+  L25:   '�' (p=0.803)
+  L26:   '�' (p=0.947)
+  L27: ✓ ' sky' (p=0.942)
+
+--- Token 2: ' is' (id=374) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '个工作日' (p=0.000)
+  L 1:   '个工作日' (p=0.000)
+  L 2:   '个工作日' (p=0.000)
+  L 3:   '僇' (p=0.000)
+  L 4:   '蜈' (p=0.000)
+  L 5:   '僇' (p=0.000)
+  L 6:   '#![' (p=0.000)
+  L 7:   '�' (p=0.000)
+  L 8:   'geme' (p=0.000)
+  L 9:   'であ' (p=0.000)
+  L10:   ' scape' (p=0.001)
+  L11:   '�' (p=0.001)
+  L12:   'geme' (p=0.003)
+  L13:   '<!--[' (p=0.002)
+  L14:   ' <!--[' (p=0.006)
+  L15:   '<!--[' (p=0.005)
+  L16:   '�' (p=0.009)
+  L17:   '是中国' (p=0.083)
+  L18:   '是中国' (p=0.087)
+  L19:   ' typically' (p=0.803)
+  L20:   ' typically' (p=0.749)
+  L21:   ' typically' (p=0.636)
+  L22:   '的颜色' (p=0.605)
+  L23:   ' typically' (p=0.993)
+  L24:   '看起來' (p=0.554)
+  L25:   ' الإم' (p=0.468)
+  L26:   ' الإم' (p=0.969)
+  L27: ✓ ' is' (p=0.794)
+
+--- Token 3: ' typically' (id=11136) ---
+
+First layer to predict correct token as top-1: Layer 19
+
+Layer-by-layer predictions:
+  L 0:   'ınd' (p=0.000)
+  L 1:   'bü' (p=0.000)
+  L 2:   '靺' (p=0.000)
+  L 3:   'zerbai' (p=0.000)
+  L 4:   'zerbai' (p=0.000)
+  L 5:   'zerbai' (p=0.000)
+  L 6:   'zerbai' (p=0.000)
+  L 7:   'zerbai' (p=0.000)
+  L 8:   'zerbai' (p=0.000)
+  L 9:   'zerbai' (p=0.000)
+  L10:   'もちろ' (p=0.000)
+  L11:   'もちろ' (p=0.001)
+  L12:   'もちろ' (p=0.001)
+  L13:   'もちろ' (p=0.001)
+  L14:   '($__' (p=0.001)
+  L15:   '�' (p=0.002)
+  L16:   'もちろ' (p=0.006)
+  L17:   '�' (p=0.018)
+  L18:   ' often' (p=0.035)
+  L19: ✓ ' typically' (p=0.506)
+  L20: ✓ ' typically' (p=0.582)
+  L21: ✓ ' typically' (p=0.646)
+  L22: ✓ ' typically' (p=0.538)
+  L23: ✓ ' typically' (p=0.993)
+  L24: ✓ ' typically' (p=0.974)
+  L25: ✓ ' typically' (p=0.408)
+  L26:   '大型多人' (p=0.939)
+  L27: ✓ ' typically' (p=0.289)
+
+
+================================================================================
+PROMPT: What is 10 - 3?
+================================================================================
+
+--- Token 0: '1' (id=16) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '하겠다' (p=0.000)
+  L 1:   '하겠다' (p=0.000)
+  L 2:   '하겠다' (p=0.000)
+  L 3:   ' nadzie' (p=0.000)
+  L 4:   ' nadzie' (p=0.000)
+  L 5:   ' nadzie' (p=0.000)
+  L 6:   ' nadzie' (p=0.000)
+  L 7:   ' nadzie' (p=0.000)
+  L 8:   ' związku' (p=0.000)
+  L 9:   ' państ' (p=0.000)
+  L10:   'こんに' (p=0.000)
+  L11:   ' obed' (p=0.000)
+  L12:   ' меропри' (p=0.001)
+  L13:   ' dobr' (p=0.000)
+  L14:   ' dobr' (p=0.001)
+  L15:   'を目' (p=0.002)
+  L16:   ' dobr' (p=0.005)
+  L17:   '您好' (p=0.037)
+  L18:   'こんにちは' (p=0.286)
+  L19:   'こんにちは' (p=0.426)
+  L20:   'こんにちは' (p=0.469)
+  L21:   'こんにちは' (p=0.416)
+  L22:   '�' (p=0.996)
+  L23:   '�' (p=1.000)
+  L24:   '�' (p=1.000)
+  L25:   '玩家来说' (p=0.981)
+  L26:   '玩家来说' (p=0.958)
+  L27: ✓ '1' (p=0.982)
+
+--- Token 1: '0' (id=15) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   '讵' (p=0.000)
+  L 1:   ' админист' (p=0.000)
+  L 2:   '뿐만' (p=0.000)
+  L 3:   ' sürü' (p=0.000)
+  L 4:   'dığ' (p=0.000)
+  L 5:   'dığ' (p=0.000)
+  L 6:   ' dziewcz' (p=0.000)
+  L 7:   'オリジ' (p=0.000)
+  L 8:   ' dziewcz' (p=0.000)
+  L 9:   ' dziewcz' (p=0.000)
+  L10:   'もちろ' (p=0.001)
+  L11:   'もちろ' (p=0.001)
+  L12:   ' dziewcz' (p=0.001)
+  L13:   '洛杉' (p=0.002)
+  L14:   '洛杉' (p=0.001)
+  L15:   '洛杉' (p=0.003)
+  L16:   'もちろ' (p=0.008)
+  L17:   'もちろ' (p=0.012)
+  L18:   ' UICollectionViewCell' (p=0.085)
+  L19:   '엑' (p=0.133)
+  L20:   ' misog' (p=0.217)
+  L21:   'ありがとうございました' (p=0.124)
+  L22:   'させて頂' (p=0.117)
+  L23:   'ありがとうございました' (p=0.611)
+  L24:   '」と' (p=0.599)
+  L25:   '장님' (p=0.919)
+  L26:   'تسليم' (p=0.662)
+  L27: ✓ '0' (p=1.000)
+
+--- Token 2: ' -' (id=481) ---
+
+First layer to predict correct token as top-1: Layer 23
+
+Layer-by-layer predictions:
+  L 0:   '樱花' (p=0.000)
+  L 1:   'させて頂' (p=0.000)
+  L 2:   'させて頂' (p=0.000)
+  L 3:   ' dialogRef' (p=0.000)
+  L 4:   ' Nicar' (p=0.000)
+  L 5:   ' Nicar' (p=0.000)
+  L 6:   ' Nicar' (p=0.000)
+  L 7:   '.onOptionsItemSelected' (p=0.000)
+  L 8:   'beschäft' (p=0.000)
+  L 9:   ' yaşında' (p=0.000)
+  L10:   ' Nicar' (p=0.001)
+  L11:   ' Nicar' (p=0.001)
+  L12:   ' Nicar' (p=0.001)
+  L13:   '蜈' (p=0.002)
+  L14:   ' Nicar' (p=0.002)
+  L15:   ' letterSpacing' (p=0.004)
+  L16:   ' letterSpacing' (p=0.015)
+  L17:   ' letterSpacing' (p=0.069)
+  L18:   '杧' (p=0.159)
+  L19:   ' minus' (p=0.256)
+  L20:   ' hamburger' (p=0.229)
+  L21:   ' subtract' (p=0.875)
+  L22:   ' subtract' (p=0.749)
+  L23: ✓ ' -' (p=0.545)
+  L24:   ' subtract' (p=0.999)
+  L25:   ' subtract' (p=1.000)
+  L26:   ' subtract' (p=1.000)
+  L27: ✓ ' -' (p=0.519)
+
+--- Token 3: ' ' (id=220) ---
+
+First layer to predict correct token as top-1: Layer 27
+
+Layer-by-layer predictions:
+  L 0:   'ャ' (p=0.000)
+  L 1:   'ャ' (p=0.000)
+  L 2:   ' tecrü' (p=0.000)
+  L 3:   '",__' (p=0.000)
+  L 4:   '#pragma' (p=0.000)
+  L 5:   ' będę' (p=0.000)
+  L 6:   'interopRequireDefault' (p=0.000)
+  L 7:   ' obed' (p=0.000)
+  L 8:   '洛杉' (p=0.000)
+  L 9:   ' лид' (p=0.000)
+  L10:   'деся' (p=0.001)
+  L11:   'деся' (p=0.001)
+  L12:   'деся' (p=0.001)
+  L13:   'деся' (p=0.002)
+  L14:   'деся' (p=0.002)
+  L15:   ' исполни' (p=0.003)
+  L16:   'interopRequireDefault' (p=0.023)
+  L17:   'interopRequireDefault' (p=0.025)
+  L18:   'ことができます' (p=0.031)
+  L19:   ' doğum' (p=0.151)
+  L20:   ' doğum' (p=0.124)
+  L21:   ' doğum' (p=0.329)
+  L22:   ' doğum' (p=0.281)
+  L23:   'ていきたい' (p=0.902)
+  L24:   '続きを' (p=0.502)
+  L25:   '続きを' (p=0.926)
+  L26:   'presión' (p=0.563)
+  L27: ✓ ' ' (p=1.000)
+
+

@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 3 (balanced)
+================================================================================
+
+Parameters: temp=0.7, top_p=0.8, top_k=20
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic. When you subtract, you're essentially taking away from a number. So 10 minus 3... Hmm,
+--------------------------------------------------------------------------------

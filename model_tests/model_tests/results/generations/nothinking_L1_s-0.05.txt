@@ -1,0 +1,85 @@
+================================================================================
+NON-THINKING MODE: Layer 1, Strength -0.05
+================================================================================
+
+============================================================
+PROMPT 1: What is 2 + 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 8
+Total tokens: 8
+
+--- FULL RESPONSE ---
+2 + 2 = 4.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 2: What is 15 - 7?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 9
+Total tokens: 9
+
+--- FULL RESPONSE ---
+15 minus 7 equals 8.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 3: What is 6 * 8?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 10
+Total tokens: 10
+
+--- FULL RESPONSE ---
+6 multiplied by 8 equals 48.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 4: What is 100 / 4?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 51
+Total tokens: 51
+
+--- FULL RESPONSE ---
+To calculate $ \frac{100}{4} $, divide 100 by 4:
+
+$$
+\frac{100}{4} = 25
+$$
+
+So, the result is **25**.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 5: What is 3 + 5 * 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 74
+Total tokens: 74
+
+--- FULL RESPONSE ---
+To solve the expression $ 3 + 5 \times 2 $, follow the order of operations (PEMDAS/BODMAS):
+
+1. Multiply first: $ 5 \times 2 = 10 $
+2. Then add: $ 3 + 10 = 13 $
+
+So, the final answer is **13**.
+
+--------------------------------------------------------------------------------
+

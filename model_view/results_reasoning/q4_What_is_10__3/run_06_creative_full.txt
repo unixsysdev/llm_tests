@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 6 (creative)
+================================================================================
+
+Parameters: temp=1.2, top_p=0.95, top_k=50
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking what 10 minus 3 is. Let me think. First, I need to recall the basic arithmetic operation here. Subtraction is subtracting a number from another. So, starting with 10
+--------------------------------------------------------------------------------

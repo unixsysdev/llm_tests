@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 1 (deterministic)
+================================================================================
+
+Parameters: temp=0.1, top_p=0.5, top_k=10
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking, "What color is the sky?" I need to figure out the answer. First, I remember that the sky is usually described as blue. But wait, maybe they're thinking of different colors based on different
+--------------------------------------------------------------------------------

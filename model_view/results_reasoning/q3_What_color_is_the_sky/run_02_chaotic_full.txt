@@ -1,0 +1,13 @@
+================================================================================
+FULL RESPONSE - RUN 2 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking what color the sky is. Let me think about this.
+
+First, I need to consider the context. The sky color doesn't change depending on people's location or time of day, but different shades can exist
+--------------------------------------------------------------------------------

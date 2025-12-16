@@ -1,0 +1,52 @@
+================================================================================
+QUESTION: What is the capital of France?
+================================================================================
+
+ACTUAL RESPONSE:
+----------------------------------------
+The capital of France is **Paris**.
+----------------------------------------
+
+ACTUAL TOKEN SEQUENCE:
+The →  capital →  of →  France →  is →  ** → Paris → ** → . → <|im_end|>
+
+================================================================================
+LAYER-BY-LAYER PREDICTIONS
+Each line shows what that layer would predict at each step
+================================================================================
+
+Layer 00: 하겠다 → ".\n\n\n\n → liğinde →  revenue → aic → ınd → ",__ → doll → ",__ → 하겠다
+Layer 01: 하겠다 → oret → ὐ → oret → -owned → もらえ → ",__ → doll → ",__ →  преим
+Layer 02: 하겠다 → oret → TURE → oret → -owned → 濉 → ",__ → doll → ",__ →  преим
+Layer 03:  nadzie → oretical → 曷 → oret → -owned → zerbai → >:</ →  � →  Matth →  преим
+Layer 04:  nadzie → oretical → >Lorem → oret → � → zerbai → >"). → 市委常委 →  Matth → 뿐만
+Layer 05:  nadzie → oret → ὐ → oret → lijk → zerbai → ",__ →  � →  Matth → 毌
+Layer 06:  nadzie → oret → 隍 → oret → 🇪 → zerbai → ",__ →  � → nore → 四个意识
+Layer 07:  nadzie → oret →  غال → oret →  граж → zerbai → ",__ →  � →  şü → 毌
+Layer 08:  меропри → oret → location → oret →  граж → zerbai → ",__ → 潦 →  граж →  граж
+Layer 09: カテゴ → oret →  غال → oret → � → もちろ → ",__ →  upro →  серь → 毌
+Layer 10:  państ → � → <ll → oret → � → もちろ → ",__ →  upro → 睽 → ヲ
+Layer 11:  państ → '\r' → <ll → oret →  пенси →  Sovere → ",__ →  upro →  irres →  unmist
+Layer 12:  меропри → '\r' → <ll → '\r' →  spokeswoman → もちろ → ",__ →  upro →  irres →  unmist
+Layer 13:  меропри → '\r' → _EDEFAULT → '\r' → � →  Sovere → ",__ → 潦 →  unmist → деж
+Layer 14: ",__ → '\r' → 喀 → '\r' → � → させて頂 → ",__ → 潦 →  unmist →  fotoğ
+Layer 15: ギャ → '\r' → 是什么呢 → '\r' →  объя → させて頂 → ",__ → � →  unmist →  unmist
+Layer 16: � → '\r' → 绦 → '\r' →  граж → 当之无愧 → � → 潦 →  unmist →  unmist
+Layer 17:  şeh → oret → 是什么呢 → '\r' → 是中国 → 是什么呢 → ",__ → 市委常委 → 毫无疑 → 返回搜狐
+Layer 18:  boyc → odore →  of → '\r' → 是中国 → สะด → � → 排名第 →  bü → <|endoftext|>
+Layer 19:  boyc → odore →  of → جمهورية → 是中国 →  ** →  العاصمة → � →  gü → <|endoftext|>
+Layer 20: ຖ → odore →  админист → جمهورية → 是中国 → ])** → Paris → /Main →  gü → <|endoftext|>
+Layer 21: France → 蛘 →  of →  France → 是中国 →  France → Paris → **, → <|endoftext|> → <|endoftext|>
+Layer 22: France → 蛘 → مدينة →  France → 是韩国 →  Paris → Paris → **, → <|endoftext|> → <|endoftext|>
+Layer 23: France → 蛘 → مدينة →  France → 是韩国 → 巴黎 → 巴黎 → **, →  olmuştur → <|endoftext|>
+Layer 24: France →  الولا → مدينة →  France → 是韩国 → 巴黎 → 巴黎 → **, →  Adresse → <|endoftext|>
+Layer 25:  België → 蛘 →  الولا →  France → 是韩国 → 巴黎 → 巴黎 → ])** → منظمات →  Şi
+Layer 26:  België →  الولا →  الولا →  France → 是韩国 → 巴黎 → 巴黎 → ])** → منظمات →  Şi
+Layer 27: The →  capital →  of →  France →  is →  ** → Paris → ** → . → <|im_end|>
+
+================================================================================
+LEGEND
+================================================================================
+␣ = space
+\n = newline
+→ separates sequential token predictions

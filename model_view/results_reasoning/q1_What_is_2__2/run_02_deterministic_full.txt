@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 2 (deterministic)
+================================================================================
+
+Parameters: temp=0.1, top_p=0.5, top_k=10
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so the question is asking, "What is 2 + 2?" Hmm, let's think about this. I know that in basic arithmetic, when you add two numbers together, you just add their values. So 2
+--------------------------------------------------------------------------------

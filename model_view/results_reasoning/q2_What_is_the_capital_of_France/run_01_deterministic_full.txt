@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 1 (deterministic)
+================================================================================
+
+Parameters: temp=0.1, top_p=0.5, top_k=10
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking for the capital of France. I know that France's capital is Paris. But I should make sure I'm not mixing up any other cities. Let me think... Yes, Paris is the capital. I don
+--------------------------------------------------------------------------------

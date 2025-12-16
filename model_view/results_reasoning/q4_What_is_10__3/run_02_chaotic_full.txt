@@ -1,0 +1,11 @@
+================================================================================
+FULL RESPONSE - RUN 2 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, so I need to figure out what 10 minus 3 is. Let me start by writing down the question. It's 10 - 3. I'm asked this as a question, probably just asking for the
+--------------------------------------------------------------------------------

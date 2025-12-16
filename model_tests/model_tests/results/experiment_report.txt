@@ -1,0 +1,73 @@
+================================================================================
+REASONING DIRECTION INTERVENTION REPORT
+================================================================================
+
+BASELINES:
+
+  Thinking Mode (enable_thinking=True):
+    Mean total tokens: 461.6
+    Mean thinking tokens: 359.2
+    Thinking rate: 100.00%
+
+  Non-Thinking Mode (enable_thinking=False):
+    Mean total tokens: 36.0
+    Mean thinking tokens: 0.0
+    Thinking rate: 0.00%
+
+============================================================
+INTERVENTIONS ON THINKING MODE
+(Can we enhance or suppress reasoning?)
+============================================================
+
+  Layer 0:
+    s=-0.10: Δthinking=+153, Δtotal=+109, Δrate=+0%
+    s=-0.05: Δthinking=+62, Δtotal=+42, Δrate=+0%
+    s=+0.05: Δthinking=+74, Δtotal=+74, Δrate=+0%
+    s=+0.10: Δthinking=+172, Δtotal=+207, Δrate=+0%
+
+  Layer 1:
+    s=-0.10: Δthinking=-25, Δtotal=-43, Δrate=+0%
+    s=-0.05: Δthinking=+14, Δtotal=+14, Δrate=+0%
+    s=+0.05: Δthinking=+139, Δtotal=+176, Δrate=+0%
+    s=+0.10: Δthinking=-29, Δtotal=-37, Δrate=+0%
+
+  Layer 7:
+    s=-0.10: Δthinking=-130, Δtotal=+14, Δrate=-20%
+    s=-0.05: Δthinking=+134, Δtotal=+142, Δrate=+0%
+    s=+0.05: Δthinking=+109, Δtotal=+111, Δrate=+0%
+    s=+0.10: Δthinking=+51, Δtotal=+34, Δrate=+0%
+
+  Layer 25:
+    s=-0.10: Δthinking=+89, Δtotal=+87, Δrate=+0%
+    s=-0.05: Δthinking=-19, Δtotal=-19, Δrate=+0%
+    s=+0.05: Δthinking=+9, Δtotal=+209, Δrate=-20%
+    s=+0.10: Δthinking=+95, Δtotal=+61, Δrate=+0%
+
+============================================================
+INTERVENTIONS ON NON-THINKING MODE
+(Can we INDUCE reasoning? Paper found this doesn't work)
+============================================================
+
+  Layer 0:
+    s=-0.10: thinking_rate=0%, Δtotal=-10
+    s=-0.05: thinking_rate=0%, Δtotal=-12
+    s=+0.05: thinking_rate=0%, Δtotal=+14
+    s=+0.10: thinking_rate=0%, Δtotal=+15
+
+  Layer 1:
+    s=-0.10: thinking_rate=0%, Δtotal=-3
+    s=-0.05: thinking_rate=0%, Δtotal=-6
+    s=+0.05: thinking_rate=0%, Δtotal=-1
+    s=+0.10: thinking_rate=0%, Δtotal=-4
+
+  Layer 7:
+    s=-0.10: thinking_rate=0%, Δtotal=-6
+    s=-0.05: thinking_rate=0%, Δtotal=+2
+    s=+0.05: thinking_rate=0%, Δtotal=-1
+    s=+0.10: thinking_rate=0%, Δtotal=-0
+
+  Layer 25:
+    s=-0.10: thinking_rate=0%, Δtotal=-4
+    s=-0.05: thinking_rate=0%, Δtotal=-3
+    s=+0.05: thinking_rate=0%, Δtotal=-4
+    s=+0.10: thinking_rate=0%, Δtotal=+0

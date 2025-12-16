@@ -1,0 +1,86 @@
+================================================================================
+NON-THINKING MODE: Layer 0, Strength -0.10
+================================================================================
+
+============================================================
+PROMPT 1: What is 2 + 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 8
+Total tokens: 8
+
+--- FULL RESPONSE ---
+2 + 2 = 4.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 2: What is 15 - 7?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 10
+Total tokens: 10
+
+--- FULL RESPONSE ---
+15 - 7 equals **8**.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 3: What is 6 * 8?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 10
+Total tokens: 10
+
+--- FULL RESPONSE ---
+6 multiplied by 8 is 48.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 4: What is 100 / 4?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 12
+Total tokens: 12
+
+--- FULL RESPONSE ---
+100 divided by 4 is 25.
+
+--------------------------------------------------------------------------------
+
+============================================================
+PROMPT 5: What is 3 + 5 * 2?
+============================================================
+Mode: nothinking
+Has thinking: False
+Thinking tokens: 0
+Answer tokens: 91
+Total tokens: 91
+
+--- FULL RESPONSE ---
+To solve the expression **3 + 5 * 2**, follow the order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication** (since it comes before addition in PEMDAS):
+   $$
+   5 * 2 = 10
+   $$
+
+2. **Addition**:
+   $$
+   3 + 10 = 13
+   $$
+
+**Answer:** 13
+
+--------------------------------------------------------------------------------
+

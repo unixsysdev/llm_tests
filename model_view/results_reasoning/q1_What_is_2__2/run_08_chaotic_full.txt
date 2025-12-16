@@ -1,0 +1,13 @@
+================================================================================
+FULL RESPONSE - RUN 8 (chaotic)
+================================================================================
+
+Parameters: temp=1.5, top_p=1.0, top_k=100
+Tokens generated: 50
+
+--------------------------------------------------------------------------------
+<think>
+Okay, the user is asking, "What is 2 + 2?" Hmm, that's straightforward. Let me break it down.
+
+First, adding 2 and 2. The results should be simple. Both numbers are 2
+--------------------------------------------------------------------------------

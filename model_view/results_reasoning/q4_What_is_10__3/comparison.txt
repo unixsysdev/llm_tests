@@ -1,0 +1,33 @@
+================================================================================
+COMPARISON: What is 10 - 3?
+================================================================================
+
+Total runs: 8
+
+RUN SUMMARY:
+--------------------------------------------------------------------------------
+Run    Preset          Temp   TopP   TopK   Tokens   Match Layer 
+--------------------------------------------------------------------------------
+1      deterministic   0.10   0.50   10     50       27          
+2      deterministic   0.10   0.50   10     50       27          
+3      balanced        0.70   0.80   20     50       27          
+4      balanced        0.70   0.80   20     50       27          
+5      creative        1.20   0.95   50     50       27          
+6      creative        1.20   0.95   50     50       27          
+7      chaotic         1.50   1.00   100    50       None        
+8      chaotic         1.50   1.00   100    50       27          
+
+RESPONSE PREVIEWS:
+--------------------------------------------------------------------------------
+Run 01 (deterministic): <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic...
+Run 02 (deterministic): <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic...
+Run 03 (balanced): <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic...
+Run 04 (balanced): <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic...
+Run 05 (creative): <think> Okay, so I need to figure out what 10 minus 3 is. Let me start by recalling basic arithmetic...
+Run 06 (creative): <think> Okay, the user is asking what 10 minus 3 is. Let me think. First, I need to recall the basic...
+Run 07 (chaotic): <think> Okay, the question is asking "What is 10 minus 3?" So, that formula in another way, right? L...
+Run 08 (chaotic): <think> Okay, the problem here is asking for 10 minus 3. Hmm, I just need to calculate that. Let me ...
+
+LAYER CONVERGENCE ANALYSIS:
+--------------------------------------------------------------------------------
+Layer 00: All runs agree on first token: 'mø'

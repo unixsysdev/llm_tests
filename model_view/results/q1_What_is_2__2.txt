@@ -1,0 +1,52 @@
+================================================================================
+QUESTION: What is 2 + 2?
+================================================================================
+
+ACTUAL RESPONSE:
+----------------------------------------
+2 + 2 = 4.
+----------------------------------------
+
+ACTUAL TOKEN SEQUENCE:
+2 →  + → ␣ → 2 →  = → ␣ → 4 → . → <|im_end|>
+
+================================================================================
+LAYER-BY-LAYER PREDICTIONS
+Each line shows what that layer would predict at each step
+================================================================================
+
+Layer 00: 하겠다 → nd → 靺 → 恁 → nd → ",__ → 恁 →  addAction → อารม
+Layer 01: 하겠다 →  админист → modx →  админист → handleRequest → เห → 하겠다 →  appré → อารม
+Layer 02: 하겠다 →  CLLocationCoordinate → modx → modx → をお → SystemService →  wygl → 쩔 → อารม
+Layer 03:  nadzie → osex →  navCtrl →  wygl → に入 →  QLatin →  wygl → 쩔 →  miejs
+Layer 04:  nadzie → osex →  fierc →  wygl → ;"><? →  QLatin →  wyja → ><?=$ →  miejs
+Layer 05:  nadzie →  disg →  testimon →  wygl → handleRequest → 是什么呢 → เถ → 쩔 → 畛
+Layer 06:  nadzie →  dziewcz → に� →  wygl → .initializeApp → деж → � →  queryInterface → 畛
+Layer 07:  nadzie → osex → 靺 →  będ →  downt → деж →  świ → 钣 →  miejs
+Layer 08:  pomys →  Nicar → füh →  będ →  arbe → деж →  wygl → 我爱你 →  miejs
+Layer 09:  państ →  dziewcz →  çoc →  bezpoś →  dziewcz → деся →  bezpoś →  dziewcz → 毌
+Layer 10: こんに →  dziewcz → деся →  wygl → 牝 →  zewnętrzn → modx → 钣 →  najle
+Layer 11:  obed →  dziewcz → деся → IconModule →  fortn → деся → modx → 쩔 → деж
+Layer 12:  меропри → osex → деся → {}'. →  rooft → деся →  zewnętrzn → InstanceState →  countert
+Layer 13:  меропри → シリ → деся →  федеральн →  bisc → 馃 →  çoc → 蜈 → деж
+Layer 14:  dobr →  Rodr → деся →  çoc →  McN → 馃 → {}'. → InstanceState →  countert
+Layer 15: を目 → をご → деся →  wygl →  McN →  expectedResult → {}'. → になりました → を目
+Layer 16:  dobr → もちろ → деся →  wygl → 孪 →  expectedResult → 什么都不 → InstanceState → スポ
+Layer 17: 您好 → もちろ → させて頂 →  wygl → köp →  expectedResult → こともあります → 쩔 →  �
+Layer 18: こんにちは → 杧 → させて頂 →  wygl → SupportedContent → 馃 → 我爱你 → 。</ → <|endoftext|>
+Layer 19: こんにちは →  الجمع → 玩家来说 →  przecież →  =", →  pudd → 隍 → 녕 → <|endoftext|>
+Layer 20: こんにちは →  الجمع → 玩家来说 → 잖아요 →  =", →  pudd → ",__ → 。</ → <|endoftext|>
+Layer 21:  misunder →  الجمع → 玩家来说 →  przecież →  equals →  ")[ → ",__ → <|endoftext|> → <|endoftext|>
+Layer 22: � →  الجمع → 玩家来说 →  الثن →  equals →  ** → ",__ → <|endoftext|> → <|endoftext|>
+Layer 23: � →  + → 玩家来说 →  الثن →  equals →  $_[ → ",__ → 返回搜狐 → <|endoftext|>
+Layer 24: � →  + → 玩家来说 →  الثن →  equals →  นาย → ",__ →  Şi → <|endoftext|>
+Layer 25: � →  +\n\n → 玩家来说 → 玩家来说 →  equals → منظمات → てくれる →  Şi → presión
+Layer 26: 玩家来说 →  قصة → 玩家来说 → 玩家来说 →  equals →  اﻷ → てくれる →  Şi →  Şi
+Layer 27: 2 →  + → ␣ → 2 →  = → ␣ → 4 → . → <|im_end|>
+
+================================================================================
+LEGEND
+================================================================================
+␣ = space
+\n = newline
+→ separates sequential token predictions

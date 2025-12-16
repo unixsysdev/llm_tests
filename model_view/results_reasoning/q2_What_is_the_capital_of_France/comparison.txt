@@ -1,0 +1,33 @@
+================================================================================
+COMPARISON: What is the capital of France?
+================================================================================
+
+Total runs: 8
+
+RUN SUMMARY:
+--------------------------------------------------------------------------------
+Run    Preset          Temp   TopP   TopK   Tokens   Match Layer 
+--------------------------------------------------------------------------------
+1      deterministic   0.10   0.50   10     50       27          
+2      deterministic   0.10   0.50   10     50       27          
+3      balanced        0.70   0.80   20     50       27          
+4      balanced        0.70   0.80   20     50       27          
+5      creative        1.20   0.95   50     50       27          
+6      creative        1.20   0.95   50     50       27          
+7      chaotic         1.50   1.00   100    50       None        
+8      chaotic         1.50   1.00   100    50       27          
+
+RESPONSE PREVIEWS:
+--------------------------------------------------------------------------------
+Run 01 (deterministic): <think> Okay, the user is asking for the capital of France. I know that France's capital is Paris. B...
+Run 02 (deterministic): <think> Okay, the user is asking for the capital of France. I know that France's capital is Paris. B...
+Run 03 (balanced): <think> Okay, the user is asking for the capital of France. I know that France's capital is Paris. B...
+Run 04 (balanced): <think> Okay, the user is asking for the capital of France. I know that France's capital is Paris. B...
+Run 05 (creative): <think> Okay, so the user is asking, "What is the capital of France?" Let me think. I know France's ...
+Run 06 (creative): <think> Okay, so the user is asking about the capital of France. I know that France's capital is Par...
+Run 07 (chaotic): <think> Okay, so I need to figure out who the capital of France is. Let's start with something real....
+Run 08 (chaotic): <think> Okay, so I’ve heard that France's capital is Paris because I know it is the main city and th...
+
+LAYER CONVERGENCE ANALYSIS:
+--------------------------------------------------------------------------------
+Layer 00: All runs agree on first token: 'mø'

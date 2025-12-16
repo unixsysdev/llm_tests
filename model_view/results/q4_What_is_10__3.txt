@@ -1,0 +1,52 @@
+================================================================================
+QUESTION: What is 10 - 3?
+================================================================================
+
+ACTUAL RESPONSE:
+----------------------------------------
+10 - 3 equals **7**.
+----------------------------------------
+
+ACTUAL TOKEN SEQUENCE:
+1 → 0 →  - → ␣ → 3 →  equals →  ** → 7 → ** → . → <|im_end|>
+
+================================================================================
+LAYER-BY-LAYER PREDICTIONS
+Each line shows what that layer would predict at each step
+================================================================================
+
+Layer 00: 하겠다 → 讵 → 樱花 → ャ → 恁 → rd → .GetHashCode → ",__ → 个多 → ",__ → อารม
+Layer 01: 하겠다 →  админист → させて頂 → ャ → เถ → 쩔 → ınd → ",__ → 个多 → techn →  преим
+Layer 02: 하겠다 → 뿐만 → させて頂 →  tecrü →  czł → 쩔 → <!--[ → ",__ →  mø →  języ → อารม
+Layer 03:  nadzie →  sürü →  dialogRef → ",__ → modx →  *)__ → <decltype → ",__ → /testify → reta →  преим
+Layer 04:  nadzie → dığ →  Nicar → #pragma →  czł → 쩔 → <decltype → ",__ → /testify →  orth →  unmist
+Layer 05:  nadzie → dığ →  Nicar →  będę →  disg → 疳 → 的美好 → ",__ →  dziewcz → เห → 畛
+Layer 06:  nadzie →  dziewcz →  Nicar → interopRequireDefault →  tecrü → 쩔 → 历史新 → ",__ →  dziewcz →  CLLocationCoordinate → zerbai
+Layer 07:  nadzie → オリジ → .onOptionsItemSelected →  obed →  wygl → 쩔 → � → ",__ → � → arith → ",__
+Layer 08:  związku →  dziewcz → beschäft → 洛杉 →  wygl →  dziewcz → ござ → ",__ →  dziewcz → arith →  граж
+Layer 09:  państ →  dziewcz →  yaşında →  лид →  bezpoś →  dziewcz → ござ → ",__ →  dziewcz →  فإ → 毌
+Layer 10: こんに → もちろ →  Nicar → деся →  wygl → 쩔 →  zewnętrzn → ",__ →  dziewcz → させて頂 →  преим
+Layer 11:  obed → もちろ →  Nicar → деся →  wygl → ประต → деся → ",__ → をご → をご →  gü
+Layer 12:  меропри →  dziewcz →  Nicar → деся →  zewnętrzn → ประต → деся → ",__ → InstanceState →  gü →  countert
+Layer 13:  dobr → 洛杉 → 蜈 → деся →  wygl → ประต → ござ →  @} → をご →  unmist → деж
+Layer 14:  dobr → 洛杉 →  Nicar → деся →  çoc →  dziewcz → 馃 → ",__ →  expectedResult → ownt →  countert
+Layer 15: を目 → 洛杉 →  letterSpacing →  исполни →  wygl →  dziewcz →  rooft → ",__ →  expectedResult → を目 → を目
+Layer 16:  dobr → もちろ →  letterSpacing → interopRequireDefault →  wygl →  McN →  expectedResult → � →  expectedResult → を目 → を目
+Layer 17: 您好 → もちろ →  letterSpacing → interopRequireDefault →  wygl →  wygl →  expectedResult → .",\n →  expectedResult → を目 →  �
+Layer 18: こんにちは →  UICollectionViewCell → 杧 → ことができます →  wygl → になりました → :",\n → ！", →  expectedResult →  gü → <|endoftext|>
+Layer 19: こんにちは → 엑 →  minus →  doğum → � →  =", →  ** →  Redistributions →  airst → xFFFFFF → <|endoftext|>
+Layer 20: こんにちは →  misog →  hamburger →  doğum → させて頂 →  =", → ])** →  Redistributions → 。</ →  nhé → <|endoftext|>
+Layer 21: こんにちは → ありがとうございました →  subtract →  doğum → させて頂 →  equals → :",\n → � → **, → .\n\n → <|endoftext|>
+Layer 22: � → させて頂 →  subtract →  doğum → 三等奖 →  equals →  ** → � → ** → <|endoftext|> → <|endoftext|>
+Layer 23: � → ありがとうございました →  - → ていきたい →  השלישי →  equals →  **/\n → � → **, → . → <|endoftext|>
+Layer 24: � → 」と →  subtract → 続きを →  השלישי →  equals →  **/\n → � → **, → . → <|endoftext|>
+Layer 25: 玩家来说 → 장님 →  subtract → 続きを →  השלישי →  equals →  **/\n →  seventy → **, → تسليم → presión
+Layer 26: 玩家来说 → تسليم →  subtract → presión → てくれる →  equals →  @{@" → 7 → **, → تسليم → presión
+Layer 27: 1 → 0 →  - → ␣ → 3 →  equals →  ** → 7 → ** → . → <|im_end|>
+
+================================================================================
+LEGEND
+================================================================================
+␣ = space
+\n = newline
+→ separates sequential token predictions
